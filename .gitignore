@@ -53,3 +53,6 @@ service-*.json
 prod-*.json
 /emulators.backup*
 /firebase-export-*/
+
+# Local pnpm package store
+.pnpm-store/
