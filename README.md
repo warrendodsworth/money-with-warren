@@ -2,7 +2,9 @@
 
 Financial literacy for people who want their money to work: simple saving habits, how investing works, and the psychology behind money decisions.
 
-Videos and shorts that explain markets and investing in plain language. (Formerly Wise Guy Investor.)
+Videos and shorts that explain markets and investing in plain language.
+
+> Future brand direction: rename to **Warren Dodsworth** — a straight personal brand, the most serious option, and one that ages well if the topics expand.
 
 ## Tools
 

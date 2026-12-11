@@ -13,7 +13,7 @@ import { SHARED_CONFIG } from './shared/shared.config';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class App {
-  protected readonly title = signal('Wiseguy Investor');
+  protected readonly title = signal('Money with Warren');
   protected readonly year = new Date().getFullYear();
 
   private router = inject(Router);

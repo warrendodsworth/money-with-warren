@@ -25,7 +25,7 @@ export const appConfig: ApplicationConfig = {
     provideZoneChangeDetection({ eventCoalescing: true }),
     provideRouter(routes),
 
-    provideCoreConfig({ id: 'wgi', title: 'Wiseguy Investor' }, { theme: 'dark' }),
+    provideCoreConfig({ id: 'wgi', title: 'Money with Warren' }, { theme: 'dark' }),
     provideFirebaseCoreLib(),
     provideMaterial(),
     provideFormly(),
