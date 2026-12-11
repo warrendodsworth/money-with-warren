@@ -1,6 +1,17 @@
-# WiseGuy Investor - Market Insights
+# Money with Warren
 
-WiseGuy Investor - Market Insights is a web application that provides users with valuable insights and analytics related to market trends, consumer behavior, and other relevant data.
+Financial literacy for people who want their money to work: simple saving habits, how investing works, and the psychology behind money decisions.
+
+Videos and shorts that explain markets and investing in plain language. (Formerly Wise Guy Investor.)
+
+## Tools
+
+- **Insight91**: helps long-term investors judge when markets and funds look overpriced or underpriced, and keep a wish list of stocks to watch. Coming soon: how each country's markets have reacted to past central bank cash rate changes. [Try Insight91](https://insight-91.web.app/)
+- **Capital gains calculator** (coming soon): a simpler way to work out your capital gains.
+
+*General information only, not financial advice.*
+
+---
 
 ---
 
